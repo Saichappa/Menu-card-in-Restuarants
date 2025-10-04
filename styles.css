@@ -1,0 +1,72 @@
+.box1{
+    width: 100%;
+    height: 100pt;
+    border-width: 10px;
+    border-color: rgb(108, 233, 35);
+    background-color: #0a0a0b;
+    position: fixed;
+    margin-top: 0%;
+} 
+.box1 img {
+            width: 100%;
+            height: 100pt;
+            object-fit: cover; Ensures the image covers the area without distortion, cropping as necessary
+            display: block;
+}
+ .box2{ 
+    margin-top: 19%;
+    position:fixed;
+    text-align:center;
+font-family: fantasy;
+align-items: center;
+margin-left: 20%;
+width: 100%;
+margin-left: 0%;
+        }
+        span{
+            color: rgb(51, 91, 12);
+        }
+        #h{
+            text-align:center;
+        }
+        .order{
+            position:absolute;
+            margin-top: 27%;
+            margin-left: 15%;
+            align-items: center;
+            justify-content: center;
+           align-content:space-between;
+           row-gap: 20px;
+        }
+        .starters{
+            font-family:cursive;
+            cursor: pointer;
+            display: inline;
+        }
+        .biryani{
+            font-family:cursive;
+            cursor: pointer;
+             display:inline;
+             margin-right: 50px;
+        }
+        .snacks{
+            font-family:cursive;
+            cursor: pointer;
+            display:inline;
+        }
+        .desserts{
+            font-family:cursive;
+            cursor: pointer;
+            display:inline;
+        }.drinks{
+            font-family:cursive;
+            cursor: pointer;
+            display:inline;
+        }h4{
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+        }
+        .container{
+            display: flex;
+            flex:0;
+            @media(max-width<=2040px)
+        }
